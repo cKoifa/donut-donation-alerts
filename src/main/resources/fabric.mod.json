@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "donutdonations",
+	"version": "${version}",
+	"name": "Donut Donation Alerts",
+	"description": "Stream-style donation alerts for DonutSMP. When someone /pays you, a toast pops up in the top-right with their head, name and amount. Bigger donations get bigger sounds and effects.",
+	"authors": [
+		"cKoifa"
+	],
+	"contact": {
+		"homepage": "https://github.com/cKoifa/donut-donation-alerts",
+		"sources": "https://github.com/cKoifa/donut-donation-alerts",
+		"issues": "https://github.com/cKoifa/donut-donation-alerts/issues"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/donutdonations/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.donutdonations.DonutDonationsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
